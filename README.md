@@ -46,6 +46,3 @@ You can also run this notebook online for free:
 - **Virginica** has the largest petals overall.
 - **Versicolor** falls between the two.
 - Scatter plot shows a strong positive correlation between sepal length and petal length.
-
-## 👨‍💻 Author
-Assignment solution prepared with Python, Pandas, and Matplotlib.
